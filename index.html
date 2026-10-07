@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Космический архив — прототип поиска ответов по документам о космических миссиях.">
+  <title>Космический архив — прототип</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Космический архив, на главную">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>КОСМИЧЕСКИЙ<br><strong>АРХИВ</strong></span>
+      </a>
+      <nav class="header-nav" aria-label="Разделы страницы">
+        <a href="#how">Как работает</a>
+        <a href="#example">Пример ответа</a>
+      </nav>
+      <span class="prototype-badge">ПРОТОТИП · КТ 1</span>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> ДОКУМЕНТЫ О КОСМОСЕ, ПОНЯТНЫЙ ОТВЕТ</p>
+          <h1 id="hero-title">Задайте вопрос.<br><em>Найдите историю.</em></h1>
+          <p class="hero-lead">Исследуйте космические миссии через вопросы. Архив найдёт нужные фрагменты документов и покажет, на чём основан ответ.</p>
+          <form class="search-panel" action="#example" method="get" aria-label="Демонстрационная форма поиска">
+            <label for="question">ВАШ ВОПРОС</label>
+            <div class="search-row">
+              <input id="question" name="question" type="search" placeholder="Например, почему Apollo 13 не высадился на Луну?" aria-describedby="search-note" required>
+              <button type="submit">Найти ответ <span aria-hidden="true">↗</span></button>
+            </div>
+            <p id="search-note">Демонстрационный макет: кнопка ведёт к примеру ниже, поиск пока не подключён.</p>
+          </form>
+          <div class="suggestions" aria-label="Примеры вопросов">
+            <span>ПОПРОБУЙТЕ СПРОСИТЬ</span>
+            <a href="#example">Что произошло с Apollo 13? <span aria-hidden="true">↗</span></a>
+            <a href="#example">Зачем миссиям нужны роверы? <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="star star-one"></div><div class="star star-two"></div><div class="star star-three"></div><div class="star star-four"></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="planet"><span class="planet-shine"></span></div>
+          <div class="signal">● &nbsp; СИГНАЛ ПРИНЯТ</div>
+          <div class="coordinate">28° 31′ N<br>80° 36′ W</div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Принципы сервиса">
+        <div><span class="strip-number">01</span><strong>Поиск по документам</strong><small>Вместо догадок — найденные фрагменты</small></div>
+        <div><span class="strip-number">02</span><strong>Ответ по контексту</strong><small>Кратко, по существу, на вашем языке</small></div>
+        <div><span class="strip-number">03</span><strong>Видимые источники</strong><small>Каждый факт можно проверить</small></div>
+      </section>
+
+      <section id="example" class="example-section" aria-labelledby="example-title">
+        <div class="section-heading"><div><p class="eyebrow">ПРИМЕР РЕЗУЛЬТАТА</p><h2 id="example-title">Ответ с маршрутом<br>к источнику.</h2></div><span class="demo-tag">ДЕМОНСТРАЦИОННЫЕ ДАННЫЕ</span></div>
+        <div class="result-grid">
+          <article class="answer-card">
+            <div class="card-top"><span class="card-icon" aria-hidden="true">✳</span><span>ВОПРОС 01 / APOLLO 13</span></div>
+            <h3>Почему Apollo 13 не высадился на Луну?</h3>
+            <p class="answer-text">Это пример того, как будет выглядеть ответ. После подключения корпуса здесь появится краткое объяснение, составленное только по найденным документам, со ссылками на конкретные фрагменты.</p>
+            <div class="answer-footer"><span class="status-dot"></span> РЕЖИМ ПРОТОТИПА <span class="footer-rule"></span> Ответ пока не генерируется</div>
+          </article>
+          <aside class="sources-card" aria-labelledby="sources-title">
+            <div class="sources-top"><span>02 / ИСТОЧНИКИ</span><span aria-hidden="true">↗</span></div>
+            <h3 id="sources-title">Проверьте сами</h3>
+            <p>После поиска здесь будут названы документы, ссылки и выдержки, подтверждающие ответ.</p>
+            <div class="source-placeholder"><span class="file-icon" aria-hidden="true">▤</span><div><strong>Название документа</strong><small>Фрагмент 01 · ссылка на оригинал</small></div></div>
+            <div class="source-placeholder"><span class="file-icon" aria-hidden="true">▤</span><div><strong>Название документа</strong><small>Фрагмент 02 · ссылка на оригинал</small></div></div>
+          </aside>
+        </div>
+        <div class="empty-state"><span aria-hidden="true">◎</span><p><strong>А если данных не хватит?</strong> Архив честно сообщит, что подтверждённый ответ не найден, и предложит близкие документы для самостоятельной проверки.</p></div>
+      </section>
+
+      <section id="how" class="how-section" aria-labelledby="how-title"><div><p class="eyebrow">ПУТЬ ЗАПРОСА</p><h2 id="how-title">От вопроса<br>до доказательства.</h2></div><ol><li><span>01</span><div><strong>Вы спрашиваете</strong><p>Своими словами, без знания названия документа.</p></div></li><li><span>02</span><div><strong>Архив ищет</strong><p>BM25 находит релевантные части подготовленного корпуса.</p></div></li><li><span>03</span><div><strong>Вы проверяете</strong><p>Ответ строится по фрагментам, а источники остаются рядом.</p></div></li></ol></section>
+    </main>
+    <footer class="site-footer"><span>КОСМИЧЕСКИЙ АРХИВ <span class="footer-star">✳</span> НИРС 2026</span><span>Контрольная точка 1 · HTML/CSS-прототип</span></footer>
+  </div>
+</body>
+</html>
