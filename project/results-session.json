@@ -1,0 +1,564 @@
+{
+  "model": "Codex, интерактивный выбор ID по top-3",
+  "utc": "2026-12-01T15:26:01.437120+00:00",
+  "k": 3,
+  "corpus_sha256": "2bfee2935e042a8b3eb687e9412cb2f74f2aab0b20d4248695c8fee700aa374b",
+  "metrics": {
+    "Recall@3": 0.8333333333333334,
+    "MRR@3": 1.0,
+    "Accuracy": 0.6,
+    "Correct Rejection Rate": 1.0
+  },
+  "rows": [
+    {
+      "question": "Какую задачу сорвала авария Apollo 13 и как спасся экипаж?",
+      "relevant": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "reference": "Apollo 13 должен был высадить астронавтов на Луну. На Apollo 13 взорвался кислородный бак, и высадку отменили. Экипаж Apollo 13 использовал лунный модуль как спасательное судно и вернулся на Землю.",
+      "id": "Q01",
+      "status": "answered",
+      "answer": "Apollo 13 должен был высадить астронавтов на Луну. [D01] На Apollo 13 взорвался кислородный бак, и высадку отменили. [D02] Экипаж Apollo 13 использовал лунный модуль как спасательное судно и вернулся на Землю. [D03]",
+      "sources": [
+        {
+          "id": "D03",
+          "title": "Apollo 13",
+          "url": "https://www.nasa.gov/mission/apollo-13/",
+          "text": "Экипаж Apollo 13 использовал лунный модуль как спасательное судно и вернулся на Землю.",
+          "score": 5.98461
+        },
+        {
+          "id": "D01",
+          "title": "Apollo 13",
+          "url": "https://www.nasa.gov/mission/apollo-13/",
+          "text": "Apollo 13 должен был высадить астронавтов на Луну.",
+          "score": 3.86172
+        },
+        {
+          "id": "D02",
+          "title": "Apollo 13",
+          "url": "https://www.nasa.gov/mission/apollo-13/",
+          "text": "На Apollo 13 взорвался кислородный бак, и высадку отменили.",
+          "score": 3.86172
+        }
+      ],
+      "correct": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "question": "Кто из экипажа Apollo 11 спустился на поверхность, кто остался на орбите и когда состоялась посадка?",
+      "relevant": [
+        "D04",
+        "D05",
+        "D06"
+      ],
+      "reference": "Лунный модуль Apollo 11 совершил посадку 20 июля 1969 года. Нил Армстронг и Базз Олдрин из экипажа Apollo 11 вышли на поверхность Луны. Майкл Коллинз оставался на лунной орбите в командном модуле Apollo 11.",
+      "id": "Q02",
+      "status": "answered",
+      "answer": "Нил Армстронг и Базз Олдрин из экипажа Apollo 11 вышли на поверхность Луны. [D05] Майкл Коллинз оставался на лунной орбите в командном модуле Apollo 11. [D06] Лунный модуль Apollo 11 совершил посадку 20 июля 1969 года. [D04]",
+      "sources": [
+        {
+          "id": "D05",
+          "title": "Apollo 11",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "text": "Нил Армстронг и Базз Олдрин из экипажа Apollo 11 вышли на поверхность Луны.",
+          "score": 8.66103
+        },
+        {
+          "id": "D06",
+          "title": "Apollo 11",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "text": "Майкл Коллинз оставался на лунной орбите в командном модуле Apollo 11.",
+          "score": 6.2849
+        },
+        {
+          "id": "D04",
+          "title": "Apollo 11",
+          "url": "https://www.nasa.gov/mission/apollo-11/",
+          "text": "Лунный модуль Apollo 11 совершил посадку 20 июля 1969 года.",
+          "score": 3.30819
+        }
+      ],
+      "correct": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "question": "Какие планеты исследовали оба Voyager, куда затем направился второй аппарат и какую границу пересекли оба?",
+      "relevant": [
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "reference": "Оба аппарата Voyager пролетели мимо Юпитера и Сатурна. Voyager 2 продолжил путь к Урану и Нептуну. Оба зонда Voyager пересекли гелиопаузу и вышли в межзвёздное пространство.",
+      "id": "Q03",
+      "status": "insufficient_evidence",
+      "answer": "В документах нет этой информации.",
+      "sources": [
+        {
+          "id": "D09",
+          "title": "Voyager",
+          "url": "https://science.nasa.gov/mission/voyager/",
+          "text": "Оба зонда Voyager пересекли гелиопаузу и вышли в межзвёздное пространство.",
+          "score": 7.55055
+        },
+        {
+          "id": "D07",
+          "title": "Voyager",
+          "url": "https://science.nasa.gov/mission/voyager/",
+          "text": "Оба аппарата Voyager пролетели мимо Юпитера и Сатурна.",
+          "score": 4.84743
+        },
+        {
+          "id": "D20",
+          "title": "Dawn",
+          "url": "https://science.nasa.gov/mission/dawn/",
+          "text": "После Весты Dawn вышел на орбиту карликовой планеты Церера.",
+          "score": 3.12424
+        }
+      ],
+      "correct": false,
+      "recall": 0.6666666666666666,
+      "rr": 1.0
+    },
+    {
+      "question": "Что изучал Cassini, куда сел его зонд и чем закончился полёт орбитального аппарата?",
+      "relevant": [
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "reference": "Cassini изучал Сатурн, его кольца и спутники. Доставленный Cassini зонд Huygens совершил посадку на Титан. Орбитальный аппарат Cassini завершил полёт погружением в атмосферу Сатурна.",
+      "id": "Q04",
+      "status": "answered",
+      "answer": "Cassini изучал Сатурн, его кольца и спутники. [D10] Доставленный Cassini зонд Huygens совершил посадку на Титан. [D11] Орбитальный аппарат Cassini завершил полёт погружением в атмосферу Сатурна. [D12]",
+      "sources": [
+        {
+          "id": "D10",
+          "title": "Cassini",
+          "url": "https://science.nasa.gov/mission/cassini/",
+          "text": "Cassini изучал Сатурн, его кольца и спутники.",
+          "score": 6.04917
+        },
+        {
+          "id": "D12",
+          "title": "Cassini",
+          "url": "https://science.nasa.gov/mission/cassini/",
+          "text": "Орбитальный аппарат Cassini завершил полёт погружением в атмосферу Сатурна.",
+          "score": 5.09049
+        },
+        {
+          "id": "D11",
+          "title": "Cassini",
+          "url": "https://science.nasa.gov/mission/cassini/",
+          "text": "Доставленный Cassini зонд Huygens совершил посадку на Титан.",
+          "score": 4.84743
+        }
+      ],
+      "correct": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "question": "У какой планеты работал Galileo, что измерял его зонд и что удалось узнать о Европе?",
+      "relevant": [
+        "D13",
+        "D14",
+        "D15"
+      ],
+      "reference": "Galileo вышел на орбиту Юпитера в 1995 году. Атмосферный зонд Galileo передал измерения состава и условий в атмосфере Юпитера. Наблюдения Galileo дали свидетельства существования океана под ледяной поверхностью Европы.",
+      "id": "Q05",
+      "status": "insufficient_evidence",
+      "answer": "В документах нет этой информации.",
+      "sources": [
+        {
+          "id": "D14",
+          "title": "Galileo",
+          "url": "https://science.nasa.gov/mission/galileo/",
+          "text": "Атмосферный зонд Galileo передал измерения состава и условий в атмосфере Юпитера.",
+          "score": 4.36098
+        },
+        {
+          "id": "D20",
+          "title": "Dawn",
+          "url": "https://science.nasa.gov/mission/dawn/",
+          "text": "После Весты Dawn вышел на орбиту карликовой планеты Церера.",
+          "score": 3.12424
+        },
+        {
+          "id": "D11",
+          "title": "Cassini",
+          "url": "https://science.nasa.gov/mission/cassini/",
+          "text": "Доставленный Cassini зонд Huygens совершил посадку на Титан.",
+          "score": 2.59727
+        }
+      ],
+      "correct": false,
+      "recall": 0.3333333333333333,
+      "rr": 1.0
+    },
+    {
+      "question": "Когда Juno вышла на орбиту, какой источник энергии использует и что исследует?",
+      "relevant": [
+        "D16",
+        "D17",
+        "D18"
+      ],
+      "reference": "Juno вышла на орбиту Юпитера в июле 2016 года. Электричество Juno получает от солнечных батарей. Juno изучает внутреннее строение Юпитера, его магнитное и гравитационное поля.",
+      "id": "Q06",
+      "status": "insufficient_evidence",
+      "answer": "В документах нет этой информации.",
+      "sources": [
+        {
+          "id": "D16",
+          "title": "Juno",
+          "url": "https://science.nasa.gov/mission/juno/",
+          "text": "Juno вышла на орбиту Юпитера в июле 2016 года.",
+          "score": 7.62456
+        },
+        {
+          "id": "D13",
+          "title": "Galileo",
+          "url": "https://science.nasa.gov/mission/galileo/",
+          "text": "Galileo вышел на орбиту Юпитера в 1995 году.",
+          "score": 2.38307
+        },
+        {
+          "id": "D17",
+          "title": "Juno",
+          "url": "https://science.nasa.gov/mission/juno/",
+          "text": "Электричество Juno получает от солнечных батарей.",
+          "score": 2.38307
+        }
+      ],
+      "correct": false,
+      "recall": 0.6666666666666666,
+      "rr": 1.0
+    },
+    {
+      "question": "Какие два тела посетил Dawn по порядку и какая тяга помогла изменить орбиту?",
+      "relevant": [
+        "D19",
+        "D20",
+        "D21"
+      ],
+      "reference": "Первой орбитальной целью Dawn стал астероид Веста. После Весты Dawn вышел на орбиту карликовой планеты Церера. Для изменения траектории Dawn использовал ионную тягу.",
+      "id": "Q07",
+      "status": "answered",
+      "answer": "После Весты Dawn вышел на орбиту карликовой планеты Церера. [D20] Для изменения траектории Dawn использовал ионную тягу. [D21]",
+      "sources": [
+        {
+          "id": "D20",
+          "title": "Dawn",
+          "url": "https://science.nasa.gov/mission/dawn/",
+          "text": "После Весты Dawn вышел на орбиту карликовой планеты Церера.",
+          "score": 4.50032
+        },
+        {
+          "id": "D13",
+          "title": "Galileo",
+          "url": "https://science.nasa.gov/mission/galileo/",
+          "text": "Galileo вышел на орбиту Юпитера в 1995 году.",
+          "score": 2.38307
+        },
+        {
+          "id": "D21",
+          "title": "Dawn",
+          "url": "https://science.nasa.gov/mission/dawn/",
+          "text": "Для изменения траектории Dawn использовал ионную тягу.",
+          "score": 2.38307
+        }
+      ],
+      "correct": false,
+      "recall": 0.6666666666666666,
+      "rr": 1.0
+    },
+    {
+      "question": "Когда аппарат New Horizons стартовал, когда достиг Плутона и какой объект посетил потом?",
+      "relevant": [
+        "D22",
+        "D23",
+        "D24"
+      ],
+      "reference": "New Horizons стартовал в январе 2006 года. В июле 2015 года New Horizons пролетел мимо Плутона. После Плутона New Horizons пролетел мимо объекта пояса Койпера Аррокот.",
+      "id": "Q08",
+      "status": "answered",
+      "answer": "New Horizons стартовал в январе 2006 года. [D22] В июле 2015 года New Horizons пролетел мимо Плутона. [D23] После Плутона New Horizons пролетел мимо объекта пояса Койпера Аррокот. [D24]",
+      "sources": [
+        {
+          "id": "D22",
+          "title": "New Horizons",
+          "url": "https://science.nasa.gov/mission/new-horizons/",
+          "text": "New Horizons стартовал в январе 2006 года.",
+          "score": 8.07493
+        },
+        {
+          "id": "D23",
+          "title": "New Horizons",
+          "url": "https://science.nasa.gov/mission/new-horizons/",
+          "text": "В июле 2015 года New Horizons пролетел мимо Плутона.",
+          "score": 6.72265
+        },
+        {
+          "id": "D24",
+          "title": "New Horizons",
+          "url": "https://science.nasa.gov/mission/new-horizons/",
+          "text": "После Плутона New Horizons пролетел мимо объекта пояса Койпера Аррокот.",
+          "score": 6.38533
+        }
+      ],
+      "correct": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "question": "Когда Pathfinder сел на Марс, как смягчил посадку и какой ровер доставил?",
+      "relevant": [
+        "D25",
+        "D26",
+        "D27"
+      ],
+      "reference": "Mars Pathfinder совершил посадку на Марс 4 июля 1997 года. Посадочный аппарат Pathfinder использовал воздушные подушки для смягчения удара. Pathfinder доставил на Марс небольшой колёсный ровер Sojourner.",
+      "id": "Q09",
+      "status": "answered",
+      "answer": "Mars Pathfinder совершил посадку на Марс 4 июля 1997 года. [D25] Посадочный аппарат Pathfinder использовал воздушные подушки для смягчения удара. [D26] Pathfinder доставил на Марс небольшой колёсный ровер Sojourner. [D27]",
+      "sources": [
+        {
+          "id": "D27",
+          "title": "Pathfinder",
+          "url": "https://science.nasa.gov/mission/mars-pathfinder/",
+          "text": "Pathfinder доставил на Марс небольшой колёсный ровер Sojourner.",
+          "score": 11.09591
+        },
+        {
+          "id": "D25",
+          "title": "Pathfinder",
+          "url": "https://science.nasa.gov/mission/mars-pathfinder/",
+          "text": "Mars Pathfinder совершил посадку на Марс 4 июля 1997 года.",
+          "score": 6.15209
+        },
+        {
+          "id": "D26",
+          "title": "Pathfinder",
+          "url": "https://science.nasa.gov/mission/mars-pathfinder/",
+          "text": "Посадочный аппарат Pathfinder использовал воздушные подушки для смягчения удара.",
+          "score": 2.13129
+        }
+      ],
+      "correct": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "question": "Где сел Perseverance, какие следы ищет и что делает с образцами?",
+      "relevant": [
+        "D28",
+        "D29",
+        "D30"
+      ],
+      "reference": "Perseverance совершил посадку в марсианском кратере Езеро. Perseverance ищет признаки древней микробной жизни. Perseverance собирает образцы марсианской породы и запечатывает их в трубки.",
+      "id": "Q10",
+      "status": "answered",
+      "answer": "Perseverance совершил посадку в марсианском кратере Езеро. [D28] Perseverance ищет признаки древней микробной жизни. [D29] Perseverance собирает образцы марсианской породы и запечатывает их в трубки. [D30]",
+      "sources": [
+        {
+          "id": "D29",
+          "title": "Perseverance",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+          "text": "Perseverance ищет признаки древней микробной жизни.",
+          "score": 5.69186
+        },
+        {
+          "id": "D28",
+          "title": "Perseverance",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+          "text": "Perseverance совершил посадку в марсианском кратере Езеро.",
+          "score": 2.38307
+        },
+        {
+          "id": "D30",
+          "title": "Perseverance",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+          "text": "Perseverance собирает образцы марсианской породы и запечатывает их в трубки.",
+          "score": 2.13129
+        }
+      ],
+      "correct": true,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "question": "Сколько стоил кислородный бак Apollo 13?",
+      "relevant": [],
+      "reference": "В документах нет этой информации.",
+      "id": "Q11",
+      "status": "insufficient_evidence",
+      "answer": "В документах нет этой информации.",
+      "sources": [
+        {
+          "id": "D02",
+          "title": "Apollo 13",
+          "url": "https://www.nasa.gov/mission/apollo-13/",
+          "text": "На Apollo 13 взорвался кислородный бак, и высадку отменили.",
+          "score": 10.1102
+        },
+        {
+          "id": "D01",
+          "title": "Apollo 13",
+          "url": "https://www.nasa.gov/mission/apollo-13/",
+          "text": "Apollo 13 должен был высадить астронавтов на Луну.",
+          "score": 3.86172
+        },
+        {
+          "id": "D03",
+          "title": "Apollo 13",
+          "url": "https://www.nasa.gov/mission/apollo-13/",
+          "text": "Экипаж Apollo 13 использовал лунный модуль как спасательное судно и вернулся на Землю.",
+          "score": 3.30819
+        }
+      ],
+      "correct": true,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "question": "Какой серийный номер у солнечной батареи Juno?",
+      "relevant": [],
+      "reference": "В документах нет этой информации.",
+      "id": "Q12",
+      "status": "insufficient_evidence",
+      "answer": "В документах нет этой информации.",
+      "sources": [
+        {
+          "id": "D17",
+          "title": "Juno",
+          "url": "https://science.nasa.gov/mission/juno/",
+          "text": "Электричество Juno получает от солнечных батарей.",
+          "score": 2.38307
+        },
+        {
+          "id": "D16",
+          "title": "Juno",
+          "url": "https://science.nasa.gov/mission/juno/",
+          "text": "Juno вышла на орбиту Юпитера в июле 2016 года.",
+          "score": 2.25016
+        },
+        {
+          "id": "D18",
+          "title": "Juno",
+          "url": "https://science.nasa.gov/mission/juno/",
+          "text": "Juno изучает внутреннее строение Юпитера, его магнитное и гравитационное поля.",
+          "score": 2.13129
+        }
+      ],
+      "correct": true,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "question": "Сколько весила упаковка подушек Pathfinder?",
+      "relevant": [],
+      "reference": "В документах нет этой информации.",
+      "id": "Q13",
+      "status": "insufficient_evidence",
+      "answer": "В документах нет этой информации.",
+      "sources": [
+        {
+          "id": "D27",
+          "title": "Pathfinder",
+          "url": "https://science.nasa.gov/mission/mars-pathfinder/",
+          "text": "Pathfinder доставил на Марс небольшой колёсный ровер Sojourner.",
+          "score": 2.25016
+        },
+        {
+          "id": "D26",
+          "title": "Pathfinder",
+          "url": "https://science.nasa.gov/mission/mars-pathfinder/",
+          "text": "Посадочный аппарат Pathfinder использовал воздушные подушки для смягчения удара.",
+          "score": 2.13129
+        },
+        {
+          "id": "D25",
+          "title": "Pathfinder",
+          "url": "https://science.nasa.gov/mission/mars-pathfinder/",
+          "text": "Mars Pathfinder совершил посадку на Марс 4 июля 1997 года.",
+          "score": 2.02435
+        }
+      ],
+      "correct": true,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "question": "Какой процессор использовал Dawn?",
+      "relevant": [],
+      "reference": "В документах нет этой информации.",
+      "id": "Q14",
+      "status": "insufficient_evidence",
+      "answer": "В документах нет этой информации.",
+      "sources": [
+        {
+          "id": "D21",
+          "title": "Dawn",
+          "url": "https://science.nasa.gov/mission/dawn/",
+          "text": "Для изменения траектории Dawn использовал ионную тягу.",
+          "score": 4.76615
+        },
+        {
+          "id": "D19",
+          "title": "Dawn",
+          "url": "https://science.nasa.gov/mission/dawn/",
+          "text": "Первой орбитальной целью Dawn стал астероид Веста.",
+          "score": 2.25016
+        },
+        {
+          "id": "D20",
+          "title": "Dawn",
+          "url": "https://science.nasa.gov/mission/dawn/",
+          "text": "После Весты Dawn вышел на орбиту карликовой планеты Церера.",
+          "score": 2.25016
+        }
+      ],
+      "correct": true,
+      "recall": null,
+      "rr": null
+    },
+    {
+      "question": "Сколько трубок Perseverance запечатал в первый месяц?",
+      "relevant": [],
+      "reference": "В документах нет этой информации.",
+      "id": "Q15",
+      "status": "insufficient_evidence",
+      "answer": "В документах нет этой информации.",
+      "sources": [
+        {
+          "id": "D28",
+          "title": "Perseverance",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+          "text": "Perseverance совершил посадку в марсианском кратере Езеро.",
+          "score": 2.38307
+        },
+        {
+          "id": "D29",
+          "title": "Perseverance",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+          "text": "Perseverance ищет признаки древней микробной жизни.",
+          "score": 2.38307
+        },
+        {
+          "id": "D30",
+          "title": "Perseverance",
+          "url": "https://science.nasa.gov/mission/mars-2020-perseverance/",
+          "text": "Perseverance собирает образцы марсианской породы и запечатывает их в трубки.",
+          "score": 2.13129
+        }
+      ],
+      "correct": true,
+      "recall": null,
+      "rr": null
+    }
+  ]
+}

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Космический архив — прототип поиска ответов по документам о космических миссиях.">
-  <title>Космический архив — прототип</title>
+  <meta name="description" content="Космический архив поиска ответов по документам о космических миссиях.">
+  <title>Космический архив</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -16,9 +16,9 @@
       </a>
       <nav class="header-nav" aria-label="Разделы страницы">
         <a href="#how">Как работает</a>
-        <a href="#example">Пример ответа</a>
+        <a href="#example">Результат</a>
       </nav>
-      <span class="prototype-badge">ПРОТОТИП · КТ 1</span>
+      <span class="prototype-badge">КТ 2 · BM25</span>
     </header>
 
     <main id="top">
@@ -27,18 +27,18 @@
           <p class="eyebrow"><span class="eyebrow-line"></span> ДОКУМЕНТЫ О КОСМОСЕ, ПОНЯТНЫЙ ОТВЕТ</p>
           <h1 id="hero-title">Задайте вопрос.<br><em>Найдите историю.</em></h1>
           <p class="hero-lead">Исследуйте космические миссии через вопросы. Архив найдёт нужные фрагменты документов и покажет, на чём основан ответ.</p>
-          <form class="search-panel" action="#example" method="get" aria-label="Демонстрационная форма поиска">
+          <form class="search-panel" action="#example" method="get" aria-label="Поиск по архиву">
             <label for="question">ВАШ ВОПРОС</label>
             <div class="search-row">
-              <input id="question" name="question" type="search" placeholder="Например, почему Apollo 13 не высадился на Луну?" aria-describedby="search-note" required>
+              <input id="question" name="question" type="search" maxlength="500" placeholder="Например, почему Apollo 13 не высадился на Луну?" aria-describedby="search-note" required>
               <button type="submit">Найти ответ <span aria-hidden="true">↗</span></button>
             </div>
-            <p id="search-note">Демонстрационный макет: кнопка ведёт к примеру ниже, поиск пока не подключён.</p>
+            <p id="search-note">30 справок о десяти космических миссиях.</p>
           </form>
           <div class="suggestions" aria-label="Примеры вопросов">
             <span>ПОПРОБУЙТЕ СПРОСИТЬ</span>
             <a href="#example">Что произошло с Apollo 13? <span aria-hidden="true">↗</span></a>
-            <a href="#example">Зачем миссиям нужны роверы? <span aria-hidden="true">↗</span></a>
+            <a href="#example">Когда стартовал New Horizons? <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="hero-art" aria-hidden="true">
@@ -56,29 +56,17 @@
         <div><span class="strip-number">03</span><strong>Видимые источники</strong><small>Каждый факт можно проверить</small></div>
       </section>
 
-      <section id="example" class="example-section" aria-labelledby="example-title">
-        <div class="section-heading"><div><p class="eyebrow">ПРИМЕР РЕЗУЛЬТАТА</p><h2 id="example-title">Ответ с маршрутом<br>к источнику.</h2></div><span class="demo-tag">ДЕМОНСТРАЦИОННЫЕ ДАННЫЕ</span></div>
+      <section id="example" class="example-section" aria-live="polite">
         <div class="result-grid">
-          <article class="answer-card">
-            <div class="card-top"><span class="card-icon" aria-hidden="true">✳</span><span>ВОПРОС 01 / APOLLO 13</span></div>
-            <h3>Почему Apollo 13 не высадился на Луну?</h3>
-            <p class="answer-text">Это пример того, как будет выглядеть ответ. После подключения корпуса здесь появится краткое объяснение, составленное только по найденным документам, со ссылками на конкретные фрагменты.</p>
-            <div class="answer-footer"><span class="status-dot"></span> РЕЖИМ ПРОТОТИПА <span class="footer-rule"></span> Ответ пока не генерируется</div>
-          </article>
-          <aside class="sources-card" aria-labelledby="sources-title">
-            <div class="sources-top"><span>02 / ИСТОЧНИКИ</span><span aria-hidden="true">↗</span></div>
-            <h3 id="sources-title">Проверьте сами</h3>
-            <p>После поиска здесь будут названы документы, ссылки и выдержки, подтверждающие ответ.</p>
-            <div class="source-placeholder"><span class="file-icon" aria-hidden="true">▤</span><div><strong>Название документа</strong><small>Фрагмент 01 · ссылка на оригинал</small></div></div>
-            <div class="source-placeholder"><span class="file-icon" aria-hidden="true">▤</span><div><strong>Название документа</strong><small>Фрагмент 02 · ссылка на оригинал</small></div></div>
-          </aside>
+          <article class="answer-card"><h2>Ответ архива</h2><p id="reply">Введите вопрос о космической миссии.</p></article>
+          <aside class="sources-card"><h2>Найденные документы</h2><div id="sources"></div></aside>
         </div>
-        <div class="empty-state"><span aria-hidden="true">◎</span><p><strong>А если данных не хватит?</strong> Архив честно сообщит, что подтверждённый ответ не найден, и предложит близкие документы для самостоятельной проверки.</p></div>
       </section>
 
       <section id="how" class="how-section" aria-labelledby="how-title"><div><p class="eyebrow">ПУТЬ ЗАПРОСА</p><h2 id="how-title">От вопроса<br>до доказательства.</h2></div><ol><li><span>01</span><div><strong>Вы спрашиваете</strong><p>Своими словами, без знания названия документа.</p></div></li><li><span>02</span><div><strong>Архив ищет</strong><p>BM25 находит релевантные части подготовленного корпуса.</p></div></li><li><span>03</span><div><strong>Вы проверяете</strong><p>Ответ строится по фрагментам, а источники остаются рядом.</p></div></li></ol></section>
     </main>
-    <footer class="site-footer"><span>КОСМИЧЕСКИЙ АРХИВ <span class="footer-star">✳</span> НИРС 2026</span><span>Контрольная точка 1 · HTML/CSS-прототип</span></footer>
+    <footer class="site-footer"><span>КОСМИЧЕСКИЙ АРХИВ <span class="footer-star">✳</span> НИРС 2026</span><span>Контрольная точка 2 · RAG</span></footer>
   </div>
+<script src="app.js"></script>
 </body>
 </html>
