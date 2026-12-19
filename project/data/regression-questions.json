@@ -1,0 +1,83 @@
+[
+  {
+    "id": "R01",
+    "question": "Информация об отмене высадки экипажей на Луну",
+    "required": [
+      "D01",
+      "D02",
+      "D03"
+    ],
+    "expected_status": "answered"
+  },
+  {
+    "id": "R02",
+    "question": "Какие пилотируемые лунные миссии не достигли своей цели и по каким причинам?",
+    "required": [
+      "D02",
+      "D64"
+    ],
+    "expected_status": "answered"
+  },
+  {
+    "id": "R03",
+    "question": "Почему Аполлон-13 не высадился на Луну?",
+    "required": [
+      "D02"
+    ],
+    "expected_status": "answered"
+  },
+  {
+    "id": "R04",
+    "question": "Что случилось с экипажем Аполлона-13 после аварии?",
+    "required": [
+      "D03"
+    ],
+    "expected_status": "answered"
+  },
+  {
+    "id": "R05",
+    "question": "Почему отменили высадку и сколько стоил бак Apollo 13?",
+    "required": [
+      "D02"
+    ],
+    "expected_status": "partial"
+  },
+  {
+    "id": "R06",
+    "question": "Сколько стоил кислородный бак Apollo 13?",
+    "required": [],
+    "expected_status": "insufficient_evidence"
+  },
+  {
+    "id": "R07",
+    "question": "Квантовая запутанность",
+    "required": [],
+    "expected_status": "insufficient_evidence"
+  },
+  {
+    "id": "R08",
+    "question": "Чем закончилась миссия Кассини и где сел Гюйгенс?",
+    "required": [
+      "D11",
+      "D12"
+    ],
+    "expected_status": "answered"
+  },
+  {
+    "id": "R09",
+    "question": "Какие экспедиции Apollo отменили из-за бюджета?",
+    "required": [
+      "D52",
+      "D54"
+    ],
+    "expected_status": "answered"
+  },
+  {
+    "id": "R10",
+    "question": "Когда стартовал New Horizons?",
+    "required": [
+      "D22"
+    ],
+    "expected_status": "answered"
+  }
+]

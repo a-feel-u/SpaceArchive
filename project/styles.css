@@ -5,3 +5,11 @@
 @media(max-width:1000px){.hero{grid-template-columns:1fr;min-height:680px}.hero-copy{max-width:670px}.hero-art{width:53%;opacity:.55}.planet{right:-55px}.result-grid{grid-template-columns:1.1fr 1fr}.answer-card,.sources-card{padding:27px}.proof-strip>div{grid-template-columns:1fr}.strip-number{margin-bottom:9px}.proof-strip small{line-height:1.4}}
 @media(max-width:700px){.site-header{height:78px;padding:0 5%}.brand{font-size:10px}.brand strong{font-size:14px}.brand-mark{width:32px;height:32px}.brand-mark:before{width:40px}.brand-mark span{width:13px;height:13px}.header-nav{display:none}.prototype-badge{margin-left:auto;font-size:8px;padding:8px}.hero{padding:72px 5% 58px;min-height:0}.hero h1{font-size:clamp(44px,11vw,67px)}.hero-lead{font-size:14px;max-width:470px}.hero-art{width:100%;opacity:.24;pointer-events:none}.planet{width:310px;height:310px;top:85px;right:-165px}.orbit-one{right:-270px}.orbit-two{right:-400px}.signal,.coordinate{display:none}.search-panel{padding:14px}.search-row{flex-direction:column}.search-row input{padding:10px 1px}.search-row button{padding:14px}.suggestions{align-items:flex-start}.suggestions>span{width:100%}.proof-strip{grid-template-columns:1fr;padding:10px 5%}.proof-strip>div,.proof-strip>div+div{border-left:0;border-top:1px solid var(--line);padding:17px 0;grid-template-columns:32px 1fr}.proof-strip>div:first-child{border-top:0}.strip-number{grid-row:span 2;margin:0}.example-section{padding:69px 5%}.section-heading{align-items:start;gap:15px;flex-direction:column}.demo-tag{font-size:9px}.result-grid{grid-template-columns:1fr}.answer-card{min-height:340px}.sources-card{min-height:320px}.how-section{grid-template-columns:1fr;gap:40px;padding:70px 5%}.site-footer{padding:26px 5%;flex-direction:column;gap:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#reply{white-space:pre-line;line-height:1.75;overflow-wrap:anywhere}
+#sources article{border-top:1px solid #c3cdcd;padding:16px 0}
+#sources article a{font-weight:700;color:#25445b;text-decoration:underline;overflow-wrap:anywhere}
+#sources article p{max-width:none;margin:9px 0 0}
+#sources article small{display:block;color:#546873;font-size:12px;margin:5px 0}
+#sources article[data-used="true"]{border-left:3px solid #ca6747;padding-left:12px}
+#reply-status{font-size:12px;font-weight:700;color:#ffc6a5}

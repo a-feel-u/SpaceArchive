@@ -1,0 +1,519 @@
+{
+  "utc": "2026-12-17T19:41:17.448230+00:00",
+  "comparison": {
+    "baseline": "КТ2 до всех доработок: 30 справок, исходная токенизация",
+    "updated": "67 справок, pymorphy3, заголовки + текст, без словарей расширения",
+    "questions": "10 неизменённых вопросов КТ2 с 30 эталонными ID",
+    "k": 3,
+    "k1": 1.2,
+    "b": 0.75,
+    "context_limit": 9,
+    "note": "Сравнение версий, не изолированное влияние лемматизации. Генерация не оценивается."
+  },
+  "baseline_corpus_sha256": "2bfee2935e042a8b3eb687e9412cb2f74f2aab0b20d4248695c8fee700aa374b",
+  "corpus_sha256": "cd0b4dbf2cdfe488c0e3396af9ab5c440805a0c3322295b42d2d86ebc9b36bb9",
+  "metrics": {
+    "baseline": {
+      "Recall@3": 0.8333333333333334,
+      "MRR@3": 1.0
+    },
+    "updated": {
+      "Recall@3": 0.9333333333333333,
+      "MRR@3": 1.0,
+      "Context Recall": 1.0
+    }
+  },
+  "rows": [
+    {
+      "id": "Q01",
+      "question": "Какую задачу сорвала авария Apollo 13 и как спасся экипаж?",
+      "relevant": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "baseline": [
+        "D03",
+        "D01",
+        "D02"
+      ],
+      "bm25": [
+        "D02",
+        "D03",
+        "D64"
+      ],
+      "context": [
+        "D02",
+        "D03",
+        "D64",
+        "D01"
+      ],
+      "baseline_recall": 1.0,
+      "baseline_rr": 1.0,
+      "recall": 0.6666666666666666,
+      "rr": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q02",
+      "question": "Кто из экипажа Apollo 11 спустился на поверхность, кто остался на орбите и когда состоялась посадка?",
+      "relevant": [
+        "D04",
+        "D05",
+        "D06"
+      ],
+      "baseline": [
+        "D05",
+        "D06",
+        "D04"
+      ],
+      "bm25": [
+        "D04",
+        "D05",
+        "D06"
+      ],
+      "context": [
+        "D04",
+        "D05",
+        "D06"
+      ],
+      "baseline_recall": 1.0,
+      "baseline_rr": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q03",
+      "question": "Какие планеты исследовали оба Voyager, куда затем направился второй аппарат и какую границу пересекли оба?",
+      "relevant": [
+        "D07",
+        "D08",
+        "D09"
+      ],
+      "baseline": [
+        "D09",
+        "D07",
+        "D20"
+      ],
+      "bm25": [
+        "D09",
+        "D07",
+        "D08"
+      ],
+      "context": [
+        "D09",
+        "D07",
+        "D08"
+      ],
+      "baseline_recall": 0.6666666666666666,
+      "baseline_rr": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q04",
+      "question": "Что изучал Cassini, куда сел его зонд и чем закончился полёт орбитального аппарата?",
+      "relevant": [
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "baseline": [
+        "D10",
+        "D12",
+        "D11"
+      ],
+      "bm25": [
+        "D12",
+        "D10",
+        "D11"
+      ],
+      "context": [
+        "D12",
+        "D10",
+        "D11"
+      ],
+      "baseline_recall": 1.0,
+      "baseline_rr": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q05",
+      "question": "У какой планеты работал Galileo, что измерял его зонд и что удалось узнать о Европе?",
+      "relevant": [
+        "D13",
+        "D14",
+        "D15"
+      ],
+      "baseline": [
+        "D14",
+        "D20",
+        "D11"
+      ],
+      "bm25": [
+        "D15",
+        "D14",
+        "D13"
+      ],
+      "context": [
+        "D15",
+        "D14",
+        "D13"
+      ],
+      "baseline_recall": 0.3333333333333333,
+      "baseline_rr": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q06",
+      "question": "Когда Juno вышла на орбиту, какой источник энергии использует и что исследует?",
+      "relevant": [
+        "D16",
+        "D17",
+        "D18"
+      ],
+      "baseline": [
+        "D16",
+        "D13",
+        "D17"
+      ],
+      "bm25": [
+        "D16",
+        "D17",
+        "D18"
+      ],
+      "context": [
+        "D16",
+        "D17",
+        "D18"
+      ],
+      "baseline_recall": 0.6666666666666666,
+      "baseline_rr": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q07",
+      "question": "Какие два тела посетил Dawn по порядку и какая тяга помогла изменить орбиту?",
+      "relevant": [
+        "D19",
+        "D20",
+        "D21"
+      ],
+      "baseline": [
+        "D20",
+        "D13",
+        "D21"
+      ],
+      "bm25": [
+        "D21",
+        "D19",
+        "D20"
+      ],
+      "context": [
+        "D21",
+        "D19",
+        "D20"
+      ],
+      "baseline_recall": 0.6666666666666666,
+      "baseline_rr": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q08",
+      "question": "Когда аппарат New Horizons стартовал, когда достиг Плутона и какой объект посетил потом?",
+      "relevant": [
+        "D22",
+        "D23",
+        "D24"
+      ],
+      "baseline": [
+        "D22",
+        "D23",
+        "D24"
+      ],
+      "bm25": [
+        "D23",
+        "D24",
+        "D22"
+      ],
+      "context": [
+        "D23",
+        "D24",
+        "D22"
+      ],
+      "baseline_recall": 1.0,
+      "baseline_rr": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q09",
+      "question": "Когда Pathfinder сел на Марс, как смягчил посадку и какой ровер доставил?",
+      "relevant": [
+        "D25",
+        "D26",
+        "D27"
+      ],
+      "baseline": [
+        "D27",
+        "D25",
+        "D26"
+      ],
+      "bm25": [
+        "D27",
+        "D25",
+        "D28"
+      ],
+      "context": [
+        "D27",
+        "D25",
+        "D28",
+        "D26",
+        "D29",
+        "D30"
+      ],
+      "baseline_recall": 1.0,
+      "baseline_rr": 1.0,
+      "recall": 0.6666666666666666,
+      "rr": 1.0,
+      "context_recall": 1.0
+    },
+    {
+      "id": "Q10",
+      "question": "Где сел Perseverance, какие следы ищет и что делает с образцами?",
+      "relevant": [
+        "D28",
+        "D29",
+        "D30"
+      ],
+      "baseline": [
+        "D29",
+        "D28",
+        "D30"
+      ],
+      "bm25": [
+        "D29",
+        "D30",
+        "D28"
+      ],
+      "context": [
+        "D29",
+        "D30",
+        "D28"
+      ],
+      "baseline_recall": 1.0,
+      "baseline_rr": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "context_recall": 1.0
+    }
+  ],
+  "regression": [
+    {
+      "id": "R01",
+      "question": "Информация об отмене высадки экипажей на Луну",
+      "required": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "expected_status": "answered",
+      "baseline": [
+        "D01"
+      ],
+      "context": [
+        "D02",
+        "D52",
+        "D65",
+        "D03",
+        "D53",
+        "D66",
+        "D01",
+        "D54",
+        "D67"
+      ],
+      "required_found": true
+    },
+    {
+      "id": "R02",
+      "question": "Какие пилотируемые лунные миссии не достигли своей цели и по каким причинам?",
+      "required": [
+        "D02",
+        "D64"
+      ],
+      "expected_status": "answered",
+      "baseline": [],
+      "context": [
+        "D02",
+        "D64",
+        "D36",
+        "D01",
+        "D34",
+        "D03",
+        "D35"
+      ],
+      "required_found": true
+    },
+    {
+      "id": "R03",
+      "question": "Почему Аполлон-13 не высадился на Луну?",
+      "required": [
+        "D02"
+      ],
+      "expected_status": "answered",
+      "baseline": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "context": [
+        "D02",
+        "D64",
+        "D01",
+        "D03"
+      ],
+      "required_found": true
+    },
+    {
+      "id": "R04",
+      "question": "Что случилось с экипажем Аполлона-13 после аварии?",
+      "required": [
+        "D03"
+      ],
+      "expected_status": "answered",
+      "baseline": [
+        "D01",
+        "D02",
+        "D03"
+      ],
+      "context": [
+        "D02",
+        "D03",
+        "D01"
+      ],
+      "required_found": true
+    },
+    {
+      "id": "R05",
+      "question": "Почему отменили высадку и сколько стоил бак Apollo 13?",
+      "required": [
+        "D02"
+      ],
+      "expected_status": "partial",
+      "baseline": [
+        "D02",
+        "D01",
+        "D03"
+      ],
+      "context": [
+        "D02",
+        "D64",
+        "D52",
+        "D01",
+        "D54",
+        "D03",
+        "D53"
+      ],
+      "required_found": true
+    },
+    {
+      "id": "R06",
+      "question": "Сколько стоил кислородный бак Apollo 13?",
+      "required": [],
+      "expected_status": "insufficient_evidence",
+      "baseline": [
+        "D02",
+        "D01",
+        "D03"
+      ],
+      "context": [
+        "D02",
+        "D01",
+        "D03"
+      ],
+      "required_found": null
+    },
+    {
+      "id": "R07",
+      "question": "Квантовая запутанность",
+      "required": [],
+      "expected_status": "insufficient_evidence",
+      "baseline": [],
+      "context": [],
+      "required_found": null
+    },
+    {
+      "id": "R08",
+      "question": "Чем закончилась миссия Кассини и где сел Гюйгенс?",
+      "required": [
+        "D11",
+        "D12"
+      ],
+      "expected_status": "answered",
+      "baseline": [],
+      "context": [
+        "D40",
+        "D47",
+        "D28",
+        "D41",
+        "D48",
+        "D30",
+        "D42",
+        "D46",
+        "D29"
+      ],
+      "required_found": false
+    },
+    {
+      "id": "R09",
+      "question": "Какие экспедиции Apollo отменили из-за бюджета?",
+      "required": [
+        "D52",
+        "D54"
+      ],
+      "expected_status": "answered",
+      "baseline": [
+        "D02",
+        "D01",
+        "D06"
+      ],
+      "context": [
+        "D54",
+        "D64",
+        "D53",
+        "D52"
+      ],
+      "required_found": true
+    },
+    {
+      "id": "R10",
+      "question": "Когда стартовал New Horizons?",
+      "required": [
+        "D22"
+      ],
+      "expected_status": "answered",
+      "baseline": [
+        "D22",
+        "D23",
+        "D24"
+      ],
+      "context": [
+        "D22",
+        "D23",
+        "D24"
+      ],
+      "required_found": true
+    }
+  ]
+}
